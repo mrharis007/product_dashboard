@@ -109,7 +109,7 @@ This project was designed to be completed within 2 days.
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/mrharis007/product_dashboard.git>
 cd product_dashboard
 
 Install dependencies:
