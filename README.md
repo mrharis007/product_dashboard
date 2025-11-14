@@ -109,10 +109,18 @@ This project was designed to be completed within 2 days.
 1. Clone the repository:
 
 ```bash
-git clone <https://github.com/mrharis007/product_dashboard.git>
+git clone https://github.com/mrharis007/product_dashboard.git
 cd product_dashboard
+```
 
-Install dependencies:
+2. Install dependencies:
+
+```bash
 flutter pub get
-Run the project
+```
+
+3. Run the project (Flutter Web):
+
+```bash
 flutter run -d chrome
+```
