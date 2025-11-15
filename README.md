@@ -44,11 +44,6 @@ This project was designed to be completed within 2 days.
 - Form includes validation for required fields.
 - State updates reactively via BLoC.
 
-### Product Details Page
-
-- Clicking a product navigates to a details page.
-- Displays product details and an Edit button using the same form logic.
-
 ### Persistent Data
 
 - Uses **local storage** to save products.
