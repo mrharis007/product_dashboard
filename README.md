@@ -19,12 +19,6 @@ This project demonstrates:
 
 ---
 
-## ⏱ Duration
-
-This project was designed to be completed within 2 days.
-
----
-
 ## ⚙️ Core Features
 
 ### Product List Page
